@@ -13,7 +13,7 @@ Je suis une étudiante ingénieure en informatique à l'ISEN Ouest, j'ai eu la c
 - **Développement Web & Mobile** : HTML, CSS, PHP, JavaScript (AJAX), SQL, Kotlin, Jetpack Compose, Firebase
 - **Outils & environnements** : Git, GitHub, Linux (administration de base), Google Colab, Suite Office
 - **Bases de données** : MySQL, PostgreSQL, Firebase, InfluxDB
-- **Soft skills** : Esprit d’analyse, travail en équipe, vulgarisation technique, autonomie, rigueur
+- **Soft skills** : Esprit d’analyse, travail en équipe, vulgarisation technique, autonomie, rigueur, curiosité
 
 ## Projets
 
